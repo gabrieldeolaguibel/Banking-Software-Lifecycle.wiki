@@ -2,6 +2,32 @@
 
 ## Table of Contents
 1. [Introduction](#introduction)
+
+---
+
+## 1. Introduction
+
+### Product Description
+
+#### Why the Software is Being Developed
+The software is being developed to enhance IE Bank Corp's existing bank account management system. The current system lacks certain features and capabilities that are essential for providing a more comprehensive and user-friendly banking experience. The development aims to address these gaps and also to prepare the system for future scalability.
+
+#### Most Important Features and Capabilities
+1. **Home Page**: A landing page that serves as the entry point for users, providing them with an overview of the services and features available.
+2. **Country Field in Bank Accounts**: Allows users to specify the country associated with a bank account, enabling more personalized services.
+3. **User Acceptance Testing (UAT) Environment**: A replica of the production environment for testing new features and updates before they go live.
+4. **Monitoring with Azure Application Insights**: To keep track of application performance and user activities.
+5. **GitHub Flow for Version Control**: Implementing a branch-based workflow strategy for more efficient code management.
+
+#### Objectives
+The primary objectives of this software project are:
+- To improve the user experience by introducing a home page and additional fields in the bank account data.
+- To address the existing technical debt by implementing best practices in software development, such as writing unit and functional tests.
+- To set up a robust workflow and monitoring system that ensures the application's reliability and performance.
+- To prepare the application for a seamless transition from the UAT environment to the production environment.
+
+This section serves as a summary decision to develop a web-based bank account management system that is both feature-rich and scalable, while also addressing existing technical debts.
+
 2. [Constraints](#constraints)
 3. [General System Description](#general-system-description)
     - [System](#system)
