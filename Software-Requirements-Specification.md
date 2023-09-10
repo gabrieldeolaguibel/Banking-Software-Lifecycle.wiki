@@ -2,10 +2,23 @@
 
 ## Table of Contents
 1. [Introduction](#introduction)
+2. [Constraints](#constraints)
+3. [General System Description](#general-system-description)
+    - [System](#system)
+    - [System Architecture Design](#system-architecture-design)
+    - [Release Strategy & Environments Design](#release-strategy--environments-design)
+4. [Functional Requirements](#functional-requirements)
+5. [Interface Requirements](#interface-requirements)
+6. [Non-Functional Requirements](#non-functional-requirements)
+    - [System Maintenance and Support](#system-maintenance-and-support)
+7. [Software Modelling](#software-modelling)
+    - [Use Case and Sequential Model](#use-case-and-sequential-model)
+    - [Class Model](#class-model)
+    - [Database Modelling](#database-modelling)
+8. [Software Quality Assurance (SQA) Requirements](#software-quality-assurance-sqa-requirements)
+    - [Test Plan](#test-plan)
 
----
-
-## 1. Introduction
+## Introduction
 
 ### Product Description
 
@@ -26,26 +39,8 @@ The primary objectives of this software project are:
 - To set up a robust workflow and monitoring system that ensures the application's reliability and performance.
 - To prepare the application for a seamless transition from the UAT environment to the production environment.
 
-This section serves as a summary decision to develop a web-based bank account management system that is both feature-rich and scalable, while also addressing existing technical debts.
+In summary, this software project aims to elevate IE Bank Corp's existing bank account management system by introducing new features, optimizing workflows, and implementing robust monitoring solutions. The overarching goal is to enhance user experience, improve system reliability, and prepare the platform for future growth and scalability.
 
-2. [Constraints](#constraints)
-3. [General System Description](#general-system-description)
-    - [System](#system)
-    - [System Architecture Design](#system-architecture-design)
-    - [Release Strategy & Environments Design](#release-strategy--environments-design)
-4. [Functional Requirements](#functional-requirements)
-5. [Interface Requirements](#interface-requirements)
-6. [Non-Functional Requirements](#non-functional-requirements)
-    - [System Maintenance and Support](#system-maintenance-and-support)
-7. [Software Modelling](#software-modelling)
-    - [Use Case and Sequential Model](#use-case-and-sequential-model)
-    - [Class Model](#class-model)
-    - [Database Modelling](#database-modelling)
-8. [Software Quality Assurance (SQA) Requirements](#software-quality-assurance-sqa-requirements)
-    - [Test Plan](#test-plan)
-
-## Introduction
-(TODO: Write the introduction here)
 
 ## Constraints
 (TODO: List the constraints here)
