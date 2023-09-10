@@ -43,7 +43,39 @@ In summary, this software project aims to elevate IE Bank Corp's existing bank a
 
 
 ## Constraints
-(TODO: List the constraints here)
+
+### Standards Imposed on the Solution
+The application is required to be deployed on Microsoft's Azure cloud platform. This imposes certain architectural constraints, such as adhering to Azure's best practices for cloud-native applications. Additionally, the project will utilize GitHub for version control, and GitHub Actions for continuous integration and continuous deployment, aligning the development process with GitHub's recommended workflow.
+
+### Schedule
+The project has a deadline which is set for October 8th, 2023, at 11:59 pm. This imposes a time constraint on all phases of development, from initial planning to final deployment, including testing and documentation. However, this may be subject to be extension based on the status of when access to the Azure services will be made available to us developers (students).
+
+### Budget
+The budget for this project is indirectly constrained by the Azure service tier that will be provided by the course instructor, Alvaro Guadamillas. This service tier is expected to have limitations on computational resources, storage, and data transfer capabilities, which will influence the design and scalability of the application. 
+
+### Preferred Software Programming Languages and Frameworks
+The project will be developed using a specific set of languages and frameworks that have been used and provided in the source code of the current system.
+- Vue.js will be used for building the frontend, focusing on the user interface and user experience.
+- Python, specifically the Flask framework, will be employed for backend development to handle API requests and business logic.
+- PostgreSQL will serve as the relational database management system for storing persistent data.
+
+### Required Development Tools
+Several development tools are mandated by the project requirements:
+- Vue CLI will be the toolchain for frontend development, providing a development server and build tools.
+- Flask will be used as the web framework for building the backend API.
+- GitHub will serve as the version control system, facilitating code reviews and team collaboration.
+- GitHub Actions will be used for automating testing and deployment tasks.
+- Azure will be the cloud platform for hosting the application and database.
+
+### Handling of Security Requirements
+Currently, there are no explicit security requirements. However, in a future real-world implementation, basic security best practices such as HTTPS encryption for data in transit and secure storage for sensitive information like passwords may be implemented.
+
+### Potential Risks
+While specific risks have not been identified, there is a general risk of exceeding the resource limitations imposed by the Azure service tier, which could result in additional costs or reduced application performance.
+
+### Policy and Regulation
+At present, there are no specific policies or regulations that the application needs to comply with. Nonetheless, the development process will aim to adhere to industry best practices for software development and cloud deployment.
+
 
 ## General System Description
 ### System
