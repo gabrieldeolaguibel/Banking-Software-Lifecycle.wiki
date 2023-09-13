@@ -152,7 +152,51 @@ The application will have three primary environments:
 Semantic versioning will be followed to keep track of the different releases of the application.
 
 ## Functional Requirements
-(TODO: List the functional requirements here)
+
+### Core Business Functions
+
+#### Current Features
+
+- **Account Listing**: Users can view a list of all bank accounts.
+- **Individual Account View**: Users can view details of individual bank accounts by their account ID.
+- **Account Deletion**: Users can delete bank accounts.
+
+#### New Features
+
+- **Home Page Display**: When users enter the root URL, a home page should be displayed.
+- **Country Field Addition**: Users should be able to add a 'country' field when creating a new account.
+
+### Sources of Inputs
+
+- **User Input**: Through web forms on the frontend for account creation and management.
+- **API Calls**: Backend API endpoints will be used to interact with the database.
+
+### Input Validation
+
+- **Account Fields**: All fields must be filled out, and the 'country' field should only accept valid country names.
+- **HTTP Methods**: Only GET, POST, PUT, and DELETE methods are allowed for respective functionalities.
+
+### Processing Requirements
+
+- **Database Operations**: CRUD operations (`db_read`, `db_add`, `db_update`, `db_delete`) will be performed on the PostgreSQL database.
+- **Error Handling**: Proper error messages should be displayed for invalid inputs or failed operations.
+
+### Outputs
+
+- **Account Information**: Upon successful CRUD operations, relevant account information will be displayed.
+- **Error Messages**: In case of an error, appropriate error messages will be shown.
+
+### Requirements Traceability Matrix (RTM)
+
+| Requirement ID | Description                              | Source          | Test Case ID |
+|----------------|------------------------------------------|-----------------|--------------|
+| FR1            | Account Listing                          | User Story #1   | TC1          |
+| FR2            | Individual Account View                  | User Story #2   | TC2          |
+| FR3            | Account Deletion                         | User Story #3   | TC3          |
+| FR4            | Display Home Page                        | User Story #4   | TC4          |
+| FR5            | Add 'Country' Field in Account Creation  | User Story #5   | TC5          |
+
+![System Requirements Diagram](https://showme.redstarplugin.com/d/d:1y7eG9Aw)
 
 ## Interface Requirements
 (TODO: Describe the interface requirements here)
