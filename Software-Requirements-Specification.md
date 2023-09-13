@@ -79,13 +79,50 @@ At present, there are no specific policies or regulations that the application n
 
 ## General System Description
 ### System
-(TODO: Describe the system here)
+The IE Bank web application is designed to operate as a component within a broader infrastructure rather than a self-contained system. It interacts with external systems and services, such as the Azure cloud platform for hosting and a PostgreSQL database for data storage. The system's infrastructure is defined and managed using Bicep language, allowing for automated and version-controlled provisioning of Azure resources.
+
+#### Components and Their Functions
+
+- **Frontend (Vue.js)**: 
+    - **Function**: Handles the user interface and user experience. 
+    - **Interface**: Communicates with the backend through RESTful API calls.
+
+- **Backend (Flask)**: 
+    - **Function**: Manages business logic, API endpoints, and data manipulation.
+    - **Interface**: Exposes RESTful APIs for the frontend and interacts with the PostgreSQL database.
+
+- **Database (PostgreSQL)**: 
+    - **Function**: Stores all the persistent data related to users, transactions, and account information.
+    - **Interface**: Accessed via SQL queries from the Flask backend.
+
+- **Azure Cloud Platform**: 
+    - **Function**: Hosts the application and provides computational resources. Incorporates both Azure's web portal and Infrastructure as Code (IaC) for resource management.
+    - **Interface**: Managed through Azure's web portal, CLI, and Bicep language for IaC.
+
+- **GitHub and GitHub Actions**: 
+    - **Function**: Provides version control and automates testing and deployment.
+    - **Interface**: Managed through GitHub's web interface and Git commands.
+
+#### External Interfaces
+
+- **User Browser**: 
+    - Users will interact with the system through web browsers, which will communicate with the frontend.
+
+- **Azure Services**: 
+    - The application will be deployed on Azure, and it will use Azure's services for cloud storage and computational resources.
+
+- **PostgreSQL Database**: 
+    - Hosted on Azure, this database will store all persistent data and will be accessed by the backend.
+
 
 ### System Architecture Design
-(TODO: Describe the system architecture here)
+Provided below is a high-level overview of the system architecture, illustrating how the different components interact with each other. It shows the flow of data and control between the user's browser, frontend, backend, database, and other services.
+
+![System Architecture Diagram](https://showme.redstarplugin.com/d/d:nKn6ZKZ5)
+
 
 ### Release Strategy & Environments Design
-(TODO: Describe the release strategy and environments design here)
+(TODO: Describe the release strategy and environment design here)
 
 ## Functional Requirements
 (TODO: List the functional requirements here)
