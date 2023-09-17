@@ -199,15 +199,91 @@ Semantic versioning will be followed to keep track of the different releases of 
 ![System Requirements Diagram](https://showme.redstarplugin.com/d/d:1y7eG9Aw)
 
 ## Interface Requirements
-(TODO: Describe the interface requirements here)
+
+### Major Interfaces Between the System and Users
+
+1. **Web User Interface (UI)**
+    - **Description**: The primary interface for users to interact with the IE Bank application. Built using React and styled with CSS, it provides various functionalities like account management, transaction history, and more.
+    - **Technology**: React, Redux, CSS
+
+2. **RESTful API**
+    - **Description**: The backend API serves as the interface for the frontend to interact with the backend system. It handles requests and responses for account management, transactions, etc.
+    - **Technology**: Flask, SQLAlchemy
+
+3. **Database Interface**
+    - **Description**: The backend interacts with the PostgreSQL database to perform CRUD (Create, Read, Update, Delete) operations.
+    - **Technology**: SQLAlchemy, PostgreSQL
+
+4. **Azure Cloud Interface**
+    - **Description**: The application is hosted on Azure, and the interface for managing cloud resources is through Azure's web portal and CLI.
+    - **Technology**: Azure Web Portal, Azure CLI
+
+5. **GitHub Interface**
+    - **Description**: Developers interact with the codebase through GitHub for version control, code reviews, and automated testing via GitHub Actions.
+    - **Technology**: GitHub, GitHub Actions
+
+### Interfaces to External Hardware Devices
+
+- **None**: The application does not directly interact with any external hardware devices.
+
+### Interfaces to Other Application Systems
+
+1. **Azure Services**
+    - **Description**: The application is deployed on Azure and uses Azure's services for cloud storage and computational resources.
+    - **Technology**: Azure App Service, Azure Database for PostgreSQL
+
+2. **GitHub Actions**
+    - **Description**: Automates the CI/CD pipeline, including testing and deployment to Azure.
+    - **Technology**: GitHub Actions
+
 
 ## Non-Functional Requirements
+
 ### System Maintenance and Support
-(TODO: Describe the system maintenance and support here)
+
+#### Maintenance Requirements
+
+1. **Regular Updates**: The system should undergo regular updates to ensure security patches and feature enhancements are applied. These updates should occur during off-peak hours to minimize disruption to users.
+  
+2. **Database Backup**: Daily backups of the PostgreSQL database should be performed and stored in a secure Azure storage account.
+
+3. **Monitoring**: Azure Application Insights will be used for real-time monitoring of the application. Any anomalies or issues should trigger alerts to the development team.
+
+4. **Error Logs**: All errors should be logged and reviewed weekly to identify any recurring issues that need to be addressed.
+
+#### Support Requirements
+
+1. **User Support**: A dedicated support team should be available during business hours to address any user concerns or issues.
+
+2. **Technical Support**: 24/7 technical support should be available to address any system outages or critical issues.
+
+3. **Peak Load**: The system should be capable of supporting up to 100,000 users during peak load times.
+
+4. **Documentation**: Comprehensive documentation should be maintained to assist both users and the development team in understanding the system's functionalities and troubleshooting issues.
+
 
 ## Software Modelling
 ### Use Case and Sequential Model
-(TODO: Describe the use case and sequential model here)
+
+#### Use Case 1: Access Home Page
+
+| Attribute | Description |
+|-----------|-------------|
+| Use Case Name | Access Home Page |
+| Summary | The user accesses the home page of the IE Bank web application to view account information. |
+| Basic Flow | 1. The user opens the web application.<br>2. The frontend requests account data from the backend.<br>3. The backend reads account data from the database.<br>4. The database returns the account data to the backend.<br>5. The backend sends the account data to the frontend.<br>6. The frontend displays the home page with account information to the user. |
+| Postconditions | The user can view account information on the home page. |
+
+#### Use Case 2: Add New Account
+
+| Attribute | Description |
+|-----------|-------------|
+| Use Case Name | Add New Account |
+| Summary | The user adds a new bank account with country information. |
+| Basic Flow | 1. The user clicks on the "Add New Account" button.<br>2. The frontend sends new account data to the backend.<br>3. The backend adds new account data to the database.<br>4. The database confirms the addition of the new account.<br>5. The backend confirms the addition to the frontend.<br>6. The frontend displays a confirmation message to the user. |
+| Postconditions | A new account is added to the user's account list. |
+
+![Use Case 2: Add New Account](https://showme.redstarplugin.com/d/d:qUlUEDPe)
 
 ### Class Model
 (TODO: Describe the class model here)
