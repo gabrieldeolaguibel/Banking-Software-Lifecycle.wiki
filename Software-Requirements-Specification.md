@@ -286,12 +286,39 @@ Semantic versioning will be followed to keep track of the different releases of 
 ![Use Case 2: Add New Account](https://showme.redstarplugin.com/d/d:qUlUEDPe)
 
 ### Class Model
-(TODO: Describe the class model here)
 
-### Database Modelling
-(TODO: Describe the database modelling here)
+The Class Model diagram provides an overview of the main classes involved in the IE Bank web application. It outlines the attributes and relationships for the `Account` classe. The `Account` class holds information about individual bank accounts, including a unique identifier (`account_id`), the current balance (`balance`), and the associated country (`country`). T
+
+![Class Model Diagram](https://showme.redstarplugin.com/d/d:RScCtVKG)
+
+### Database Modeling
+The database model consists of two main entities: `Account` and `Transaction`. The `Account` entity contains details like `account_id`, `balance`, and `country`. The `Transaction` entity includes `transaction_id`, `amount`, `type`, and `account_id` as its attributes. An `Account` can have multiple `Transactions`, which is represented by a one-to-many relationship.
+
+![Entity Relationship Diagram](https://showme.redstarplugin.com/d/d:nArmS7WY)
 
 ## Software Quality Assurance (SQA) Requirements
 ### Test Plan
-(TODO: Describe the test plan here)
+
+#### Description
+The Test Plan for this project is aligned with the requirements set forth by the assignment description. It aims to ensure the quality and reliability of both new features and existing functionalities. The plan outlines the testing approach, activities, techniques, and tools to be used.
+
+#### Testing Approach
+The testing approach for this project will be a combination of Unit Tests and Functional Tests. Unit tests will be written for the backend API code to test individual components, while functional tests will be used to test the system as a whole, including the interaction between the frontend and backend.
+
+- **Unit Tests**: Will be written in Python using the `unittest` framework.
+- **Functional Tests**: Will be written to test the frontend-backend interaction and will simulate user behavior.
+  
+Testing tools to be used include GitHub Actions for automated testing and Azure Application Insights for monitoring.
+
+#### Testing Tasks to be Performed
+1. **Write Unit Tests for Backend API**: To test individual components and ensure they work as expected.
+    - **Responsible**: Developer
+2. **Write Functional Tests for System Interaction**: To test the system as a whole and ensure that new features integrate well with existing functionalities.
+    - **Responsible**: Developer
+3. **Automate Testing with GitHub Actions**: To ensure that tests are run automatically upon code pushes and pull requests.
+    - **Responsible**: Developer
+4. **Monitor Application with Azure Application Insights**: To track performance and catch issues early.
+    - **Responsible**: Developer
+
+
 
