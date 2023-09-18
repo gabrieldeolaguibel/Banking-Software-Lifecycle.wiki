@@ -292,9 +292,7 @@ The Class Model diagram provides an overview of the main classes involved in the
 ![Class Model Diagram](https://showme.redstarplugin.com/d/d:RScCtVKG)
 
 ### Database Modeling
-The database model consists of two main entities: `Account` and `Transaction`. The `Account` entity contains details like `account_id`, `balance`, and `country`. The `Transaction` entity includes `transaction_id`, `amount`, `type`, and `account_id` as its attributes. An `Account` can have multiple `Transactions`, which is represented by a one-to-many relationship.
-
-![Entity Relationship Diagram](https://showme.redstarplugin.com/d/d:nArmS7WY)
+The database model consists of two main entities: `Account` and `Transaction`. The `Account` entity contains details like `account_id`, `balance`, and `country`. Due to the simplicity of the system, there is only one table in the database and thus there is no need to present a entity-relationship diagram
 
 ## Software Quality Assurance (SQA) Requirements
 ### Test Plan
