@@ -128,24 +128,25 @@ Provided below is a high-level overview of the system architecture, illustrating
 The application will follow a Continuous Integration/Continuous Deployment (CI/CD) model facilitated by GitHub Actions. This ensures that any new changes pushed to the repository are automatically tested and deployed to the Azure cloud platform.
 
 1. **Development Phase**: Developers work on feature branches and create pull requests when a feature is complete.
-2. **Code Review**: Pull requests are reviewed by team members. Automated tests, including unit tests, are run to ensure code quality.
+2. **Code Review**: Pull requests are reviewed before merged. Automated tests, including unit tests, are run to ensure code quality.
 3. **Merge and Deploy**: Once approved, the changes are merged into the main branch, triggering an automated deployment to the Azure cloud platform.
 
 ### Environments
 
 The application will have three primary environments:
 
-1. **Local Development Environment**: 
+1. **Local Environment**: 
     - **Purpose**: For individual developers to test features locally.
-    - **Tools**: Local IDE, local instance of PostgreSQL database.
-  
-2. **Staging Environment**: 
-    - **Purpose**: To test the application in a production-like setting but without affecting the actual users.
+    - **Tools**: Local IDE, local instance of PostgreSQL database. Frontend and Backend Debuggers.
+
+2. **Development (Azure) **: 
+    - **Purpose**: To deploy code to the cloud at a smaller scale.
     - **Tools**: Azure cloud platform, GitHub Actions for CI/CD, Staging PostgreSQL database on Azure.
   
-3. **Production Environment**: 
-    - **Purpose**: The live environment accessed by the end-users.
-    - **Tools**: Azure cloud platform, GitHub Actions for CI/CD, Production PostgreSQL database on Azure.
+2. **UAT**: 
+    - **Purpose**: To test the application in a production-like setting but without affecting the actual users. Will be utilizing higher speeds of Azure services
+    - **Tools**: Azure cloud platform, GitHub Actions for CI/CD, Staging PostgreSQL database on Azure.
+ 
 
 ### Versioning
 
