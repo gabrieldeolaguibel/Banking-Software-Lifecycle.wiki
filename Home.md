@@ -288,9 +288,9 @@ Semantic versioning will be followed to keep track of the different releases of 
 
 ### Class Model
 
-The Class Model diagram provides an overview of the main classes involved in the IE Bank web application. It outlines the attributes and relationships for the `Account` classe. The `Account` class holds information about individual bank accounts, including a unique identifier (`account_id`), the current balance (`balance`), and the associated country (`country`). T
+The Class Model diagram provides an overview of the main classes involved in the IE Bank web application. It outlines the attributes and relationships for the `Account` classe. The `Account` class holds information about individual bank accounts, including a unique identifier (`account_id`), the current balance (`balance`), and the associated country (`country`). 
 
-![Class Model Diagram](https://showme.redstarplugin.com/d/d:RScCtVKG)
+![Class Model Diagram](https://showme.redstarplugin.com/d/d:WAJNwNU7)
 
 ### Database Modeling
 The database model consists of main entity: `Account`. The `Account` entity contains details like `account_name`, `account_number`, `account_balance`,  `account_currency`, `account_country`, and `account status`. Due to the simplicity of the system, there is only one table in the database and thus there is no need to present a entity-relationship diagram
