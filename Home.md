@@ -313,5 +313,36 @@ Testing tools to be used include GitHub Actions for automated testing and Azure 
 4. **Monitor Application with Azure Application Insights**: To track performance and catch issues early.
     - **Responsible**: Developer
 
+#### New Tests Added
 
+##### Functional Tests:
+1. **Update Account Test**:
+    - **Description**: This test checks the functionality of updating an account.
+    - **Test Steps**:
+        - Given a Flask application.
+        - When the '/accounts/<int:id>' page is posted to with a PUT request.
+        - Then the response should be valid and return a status code of 200.
+    - **Responsible**: Developer
 
+2. **Delete Account Test**:
+    - **Description**: This test checks the functionality of deleting an account.
+    - **Test Steps**:
+        - Given a Flask application.
+        - When the '/accounts/<int:id>' page is posted to with a DELETE request.
+        - Then the response should be valid and return a status code of 200.
+    - **Responsible**: Developer
+
+##### Unit Tests:
+1. **Account Model Initialization Test**:
+    - **Description**: This test checks the initialization of an account object with specific values and verifies if the fields are set correctly.
+    - **Test Steps**:
+        - Initialize an account object with specific values.
+        - Check if the fields of the account object are set correctly.
+    - **Responsible**: Developer
+
+2. **Account Model String Representation Test**:
+    - **Description**: This test checks the string representation of an account object. The string representation of an object is often used for debugging and logging purposes.
+    - **Test Steps**:
+        - Initialize an account object with specific values.
+        - Check if the string representation of the account object is as expected.
+    - **Responsible**: Developer
