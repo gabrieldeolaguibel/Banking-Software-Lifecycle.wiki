@@ -139,7 +139,7 @@ The application will have three primary environments:
     - **Purpose**: For individual developers to test features locally.
     - **Tools**: Local IDE, local instance of PostgreSQL database. Frontend and Backend Debuggers.
 
-2. **Development (Azure) **: 
+2. **Development (Azure)**: 
     - **Purpose**: To deploy code to the cloud at a smaller scale.
     - **Tools**: Azure cloud platform, GitHub Actions for CI/CD, Staging PostgreSQL database on Azure.
   
@@ -244,23 +244,17 @@ Semantic versioning will be followed to keep track of the different releases of 
 
 #### Maintenance Requirements
 
-1. **Regular Updates**: The system should undergo regular updates to ensure security patches and feature enhancements are applied. These updates should occur during off-peak hours to minimize disruption to users.
-  
-2. **Database Backup**: Daily backups of the PostgreSQL database should be performed and stored in a secure Azure storage account.
+1. **Regular Updates**: Throughout the project, system should undergo regular updates and feature enhancements are applied. 
 
-3. **Monitoring**: Azure Application Insights will be used for real-time monitoring of the application. Any anomalies or issues should trigger alerts to the development team.
 
-4. **Error Logs**: All errors should be logged and reviewed weekly to identify any recurring issues that need to be addressed.
+2. **Monitoring**: Azure Application Insights will be used for real-time monitoring of the application. Any anomalies or issues should trigger alerts to the development team.
+
 
 #### Support Requirements
 
-1. **User Support**: A dedicated support team should be available during business hours to address any user concerns or issues.
+1. **Peak Load**: The system should be capable of supporting up to 100,000 users during peak load times.
 
-2. **Technical Support**: 24/7 technical support should be available to address any system outages or critical issues.
-
-3. **Peak Load**: The system should be capable of supporting up to 100,000 users during peak load times.
-
-4. **Documentation**: Comprehensive documentation should be maintained to assist both users and the development team in understanding the system's functionalities and troubleshooting issues.
+2. **Documentation**: Comprehensive documentation (such as this one) should be maintained to assist both users and the development team in understanding the system's functionalities and troubleshooting issues.
 
 
 ## Software Modelling
